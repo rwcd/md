@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      authentication-database: admin
+      username: ${USERNAME_DM:root}
+      password: ${PASSWORD_DM:example}
+      database: ${DATABASE_DM:datamart}
+      port: ${PORT_DM:27017}
+      host: ${HOST_DM:localhost}
